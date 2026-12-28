@@ -98,7 +98,7 @@ function Account() {
               {mine.data.map((r) => (
                 <li key={r.id} className="border-b py-5">
                   <p className="flex justify-between text-sm"><span className="text-muted-foreground">{faDate(r.created_at)}</span><span className="text-primary">{STATUS[r.status]}</span></p>
-                  <ul className="mt-2 font-semibold">{linesOf(r.items).map((l) => <li key={l.slug}>{l.title} {l.qty > 1 && `× ${fa(l.qty)}`}</li>)}</ul>
+                  <ul className="mt-2 font-semibold">{linesOf(r.items).map((l) => <li key={l.slug}><bdi>{l.title}</bdi> {l.qty > 1 && `× ${fa(l.qty)}`}</li>)}</ul>
                   <p className="mt-2 text-sm text-silver">{toman(r.total_toman)}{r.has_unpriced && " و خودروهای نیازمند استعلام"}</p>
                 </li>
               ))}

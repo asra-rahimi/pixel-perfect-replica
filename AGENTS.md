@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project decisions
+
+- Catalogue seed comes from `data/*.txt` through `data/build.py`; figures are kept only when the cited source text contains them, because nothing here may be guessed.
+- One `cars` row is one trim and carries its own photo, text and engine data, so a card can never mix two cars.
+- Prices enter only through `recordPrices` in `src/lib/prices.server.ts` (admin form and `/api/public/prices/ingest`), so every price has a source and a time.
+- Visitor data goes through `src/lib/store.ts`: change its shape by raising `SCHEMA_VERSION` and adding a migration step, so saved carts and garages survive.
+- Purchase, contact and moderation writes run in server functions; totals are recomputed on the server because browser values are untrusted.

@@ -10,18 +10,18 @@ export function BrandMark({
 }) {
   return (
     <span
-      className={`grid place-items-center overflow-hidden rounded-lg bg-plate p-3 text-plate-foreground ${className}`}
+      className={`grid grid-cols-[minmax(0,1fr)] grid-rows-[minmax(0,1fr)] place-items-center overflow-hidden rounded-lg bg-plate p-3 text-plate-foreground ${className}`}
     >
       {brand.logo_url ? (
         <img
           src={brand.logo_url}
           alt=""
           loading="lazy"
-          className="size-full object-contain"
+          className="size-full min-h-0 object-contain"
           draggable={false}
         />
       ) : (
-        <span className="badge-type truncate text-sm" dir="ltr">
+        <span className="badge-type max-w-full truncate text-sm" dir="ltr">
           {brand.name_en}
         </span>
       )}

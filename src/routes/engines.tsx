@@ -110,7 +110,7 @@ function Engines() {
                     <div>
                       <h3 className="badge-type text-right text-lg" dir="ltr">{g.code}</h3>
                       <p className="text-xs text-muted-foreground">
-                        {[g.family && `خانوادهٔ ${g.family}`, cc && `${num(cc)} سی‌سی`, `${fa(g.cars.length)} تیپ`].filter(Boolean).join(" · ")}
+                        {[g.family && `خانوادهٔ \u2068${g.family}\u2069`, cc && `${num(cc)} سی‌سی`, `${fa(g.cars.length)} تیپ`].filter(Boolean).join(" · ")}
                       </p>
                     </div>
                     <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">

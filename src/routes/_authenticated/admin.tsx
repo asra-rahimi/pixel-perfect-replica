@@ -118,7 +118,7 @@ function Panel() {
             <div>
               <h3 className="text-lg font-bold">{r.full_name} <span className="text-sm font-normal text-muted-foreground">{r.city}، {timeAgo(r.created_at)}</span></h3>
               <a href={`tel:${r.phone}`} dir="ltr" className="text-primary">{fa(r.phone)}</a>
-              <ul className="mt-2">{(Array.isArray(r.items) ? (r.items as unknown as Line[]) : []).map((l) => <li key={l.slug}>{l.title} × {fa(l.qty)}</li>)}</ul>
+              <ul className="mt-2">{(Array.isArray(r.items) ? (r.items as unknown as Line[]) : []).map((l) => <li key={l.slug}><bdi>{l.title}</bdi> × {fa(l.qty)}</li>)}</ul>
               <p className="mt-1 text-sm text-silver">{toman(r.total_toman)}{r.has_unpriced && " + استعلام"}</p>
               {r.note && <p className="mt-2 text-sm whitespace-pre-line text-muted-foreground">{r.note}</p>}
             </div>

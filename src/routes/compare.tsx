@@ -162,8 +162,8 @@ function Compare() {
           <>
             {cars.length === 1 && <p className="mb-6 text-warning">برای مقایسه دست‌کم یک خودروی دیگر اضافه کنید.</p>}
             <div className="relative -mx-[clamp(1rem,4vw,3.5rem)] overflow-x-auto px-[clamp(1rem,4vw,3.5rem)]" tabIndex={0} role="region" aria-label="جدول مقایسه">
-              <table className="w-full table-fixed border-separate border-spacing-0 text-sm" style={{ minWidth: `${7 + cars.length * 10.5}rem` }}>
-                <colgroup><col className="w-28 lg:w-44" />{cars.map((c) => <col key={c.slug} />)}</colgroup>
+              <table className="w-full table-fixed border-separate border-spacing-0 text-sm" style={{ minWidth: `${5.25 + cars.length * 8.4}rem` }}>
+                <colgroup><col className="w-21 lg:w-44" />{cars.map((c) => <col key={c.slug} />)}</colgroup>
                 <thead>
                   <tr>
                     <td className="sticky right-0 z-10 bg-background align-bottom">

@@ -107,7 +107,8 @@ function Editor({ id, initial, initialPhotos }: { id: string | null; initial: Fo
   );
   const price = parseNumber(form.price);
   return (
-    <form noValidate onSubmit={submit} className="wrap max-w-4xl! space-y-14">
+    <form noValidate onSubmit={submit} className="wrap">
+      <div className="max-w-4xl space-y-14">
       <fieldset className="space-y-5">
         <legend className="mb-5 text-2xl font-bold">خودرو</legend>
         <div className="grid gap-5 sm:grid-cols-2">
@@ -155,6 +156,7 @@ function Editor({ id, initial, initialPhotos }: { id: string | null; initial: Fo
       <div className="flex gap-3">
         <Button type="submit" size="lg" disabled={m.isPending || uploading > 0}>{m.isPending ? "در حال ارسال…" : uploading ? "صبر کنید تا عکس‌ها برسند" : "ارسال برای بررسی"}</Button>
         <Button asChild variant="ghost" size="lg"><Link to="/my-listings">انصراف</Link></Button>
+      </div>
       </div>
     </form>
   );

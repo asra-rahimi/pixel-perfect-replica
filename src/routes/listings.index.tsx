@@ -27,7 +27,7 @@ const query = (s: S) => {
     ...(s.q && { q: s.q.slice(0, 60) }), ...(s.brand && { brand: s.brand }), ...(s.city && { city: s.city }),
     ...(s.condition && { condition: s.condition }), ...(s.sort && { sort: s.sort }), ...(s.max && s.max > 0 && { max: s.max }),
   };
-  return queryOptions({ queryKey: ["listings", data], queryFn: () => getListings({ data }) });
+  return queryOptions({ queryKey: ["listings", data], queryFn: () => getListings({ data }), staleTime: 60_000 });
 };
 
 export const Route = createFileRoute("/listings/")({
@@ -44,7 +44,8 @@ const PRICES: [string, string][] = [["2000000000", "تا ۲ میلیارد"], ["
 function Listings() {
   const s = Route.useSearch();
   const navigate = Route.useNavigate();
-  const { data } = useSuspenseQuery(query(s));
+  // The first paint reuses the server copy: photo links are signed anew on every fetch.
+  const { data } = useSuspenseQuery({ ...query(s), initialData: Route.useLoaderData() });
   const { brands, nameOf } = useBrandNames();
   const page = Math.max(1, Math.trunc(s.page ?? 1));
   const set = (p: Partial<S>) => void navigate({ to: ".", search: (prev) => ({ ...prev, page: undefined, ...p }), resetScroll: "page" in p });
