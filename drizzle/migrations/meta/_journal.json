@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798481117545,
+      "tag": "0000_autotech_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798481629742,
+      "tag": "0001_car_latest_prices_view",
+      "breakpoints": true
+    }
+  ]
+}

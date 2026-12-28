@@ -1,0 +1,389 @@
+# M|key|brand|fa|en|manufacturer|owner|origin|body|L|W|H|WB|wiki|popularity|summary
+# T|suffix|trim|from|to|trans|gearbox|engine|family|cc|hp|nm|asp|fuel|drive|src|cons
+# from/to follow the model calendar; to="-" means still produced; empty means unknown
+M|tara|ikco|تارا|Tara|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|sedan|4519|1748|1466|2652|IKCO Tara|98|سدان ملی ایران‌خودرو با صندوق جادار و گیربکس شش‌سرعته؛ گزینه‌ای برای خانواده‌ای که فضای بار می‌خواهد.
+T|v1|دستی V1|1400|-|manual|۶ سرعته دستی|TU5P|TU5|1587|113|144|na|petrol|fwd|shahrebours|7.2
+T|v4|اتوماتیک V4|1401|-|automatic|۶ سرعته اتوماتیک|TU5P|TU5|1587|113|144|na|petrol|fwd|tamir|
+T|turbo|اتوماتیک توربو||-|automatic|۶ سرعته اتوماتیک|EF7P-TC|EF7||||turbo|petrol|fwd|wiki|
+M|dena|ikco|دنا|Dena|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|sedan|4558|1720|1460|2671|IKCO Dena|80|نسل نخست دنا بر پایهٔ سمند؛ تولید آن با جایگزینی دنا پلاس پایان یافته است.
+T|ef7|دنده‌ای EF7|1394|1400|manual|۵ سرعته دستی|EF7|EF7|1648|||na|petrol|fwd|wiki|
+M|dena-plus|ikco|دنا پلاس|Dena Plus|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|sedan|4559|1720|1460|2671|IKCO Dena|96|سدان جادار ایران‌خودرو با دو انتخاب تنفس طبیعی و توربو.
+T|mt6|۶ دنده دستی|1396|-|manual|۶ سرعته دستی|EF7P|EF7|1645|113|155|na|petrol|fwd|shahrebours|7.4
+T|turbo-at|توربو اتوماتیک||-|automatic|۶ سرعته اتوماتیک|EF7TC|EF7|1645|150|215|turbo|petrol|fwd|tamir|
+M|samand|ikco|سمند|Samand|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|sedan|4502|1720|1460|2671|IKCO Samand|74|خودروی ملی نسل اول؛ از ۱۳۸۰ تا ۱۴۰۱ در خط تولید ماند.
+T|lx|LX|1380|1401|manual|۵ سرعته دستی|XU7JP/L3|XU7|1761|100||na|petrol|fwd|wiki|
+T|ef7|EF7||1401|manual|۵ سرعته دستی|EF7|EF7|1648|113||na|petrol|fwd|wiki|
+M|soren|ikco|سورن|Soren|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|sedan|4527|1720|1460|2671|IKCO Soren|70|نسخهٔ مجهزتر سمند که از ۱۳۸۶ وارد بازار شد.
+T|elx|ELX|1386|1398|manual|۵ سرعته دستی|XU7JP/L3|XU7|1761|||na|petrol|fwd|wiki|
+M|soren-plus|ikco|سورن پلاس|Soren Plus|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|sedan|4527|1720|1460|2671|IKCO Soren|90|سدان خانوادگی اقتصادی با کابین بزرگ و چهار ترکیب موتور.
+T|xu7p|XU7P|1399|-|manual|۵ سرعته دستی|XU7P|XU7|1761|98|146|na|petrol|fwd|shahrebours|7.6
+T|tu5p|TU5P||-|manual|۵ سرعته دستی|TU5P|TU5|1587|113|144|na|petrol|fwd|hamrah|
+T|cng|دوگانه‌سوز کپسول بزرگ||-|manual|۵ سرعته دستی|EF7|EF7|1648|||na|cng|fwd|wiki|
+M|peugeot-405|peugeot|پژو ۴۰۵|Peugeot 405|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|sedan|4408|1716|1390|2669|Peugeot 405|78|یکی از پرتولیدترین سدان‌های تاریخ ایران؛ تولید داخلی آن در ۱۴۰۱ پایان یافت.
+T|glx|GLX|1371|1401|manual|۵ سرعته دستی|XU7|XU7|1761|||na|petrol|fwd|wiki|
+M|peugeot-pars|peugeot|پژو پارس|Peugeot Pars|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|sedan|||||Peugeot Pars|82|نسخهٔ بازطراحی‌شدهٔ ۴۰۵ برای بازار ایران.
+T|xu7|XU7|1379|1403|manual|۵ سرعته دستی|XU7|XU7|1761|||na|petrol|fwd|wiki|
+T|elx-xu7jp4|XU7JP4 (۱۶ سوپاپ)||1403|manual|۵ سرعته دستی|XU7 JP4|XU7|1761|||na|petrol|fwd|wiki|
+T|tu5|TU5||1403|manual|۵ سرعته دستی|TU5 JP4|TU5|1587|||na|petrol|fwd|wiki|
+M|peugeot-206|peugeot|پژو ۲۰۶|Peugeot 206|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|hatchback|3835|1652|1428|2442|Peugeot 206|84|هاچ‌بک محبوب شهری با قطعات فراوان و بازار دست‌دوم پررونق.
+T|type2|تیپ ۲|||manual|۵ سرعته دستی|TU3|TU3|1360|||na|petrol|fwd|wiki|
+T|type5|تیپ ۵|||manual|۵ سرعته دستی|TU5JP4|TU5|1587|||na|petrol|fwd|wiki|
+M|peugeot-207|peugeot|پژو ۲۰۷|Peugeot 207i|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|hatchback|3872|1669|1441|2443||97|نسخهٔ ایرانی ۲۰۷ که از نظر سازه بر پایهٔ ۲۰۶ است و با ۲۰۷ اروپایی تفاوت دارد.
+T|tu3|دنده‌ای TU3|1402|-|manual|۵ سرعته دستی|TU3|TU3|1360|75|118|na|petrol|fwd|hamrah|
+T|tu5p-mt|دنده‌ای TU5P (فرمان برقی)||-|manual|۵ سرعته دستی|TU5P|TU5|1587|113|144|na|petrol|fwd|hamrah|
+T|pano-mt|دنده‌ای پانوراما TU5P||-|manual|۵ سرعته دستی|TU5P|TU5|1587|113|144|na|petrol|fwd|hamrah|
+T|at|اتوماتیک TU5P|1401|-|automatic|۶ سرعته اتوماتیک|TU5P|TU5|1587|113|144|na|petrol|fwd|bama207|7.4
+T|pano-at|اتوماتیک پانوراما TU5P|1401|-|automatic|۶ سرعته اتوماتیک|TU5P|TU5|1587|113|144|na|petrol|fwd|bama207|7.4
+M|peugeot-305|peugeot|پژو ۳۰۵|Peugeot 305|پژو|استلانتیس|imported|sedan|4240|1635||2620|Peugeot 305|20|مدل تاریخی پژو که از ۱۹۷۷ تا ۱۹۸۹ تولید شد و جایگزین ۳۰۴ بود.
+T|gr|GR — مدل تاریخی|1977|1989|manual|۴ و ۵ سرعته دستی|XR5|X|1472|||na|petrol|fwd|wiki|
+M|runna|ikco|رانا|Runna|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|sedan|4292|1684|1453||IKCO Runna|60|سدان جمع‌وجور بر پایهٔ ۲۰۶ صندوق‌دار.
+T|lx|LX|1389||manual|۵ سرعته دستی|TU5JP4|TU5|1587|109||na|petrol|fwd|wiki|
+M|runna-plus|ikco|رانا پلاس|Runna Plus|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|sedan|4292|1684|1453||IKCO Runna|88|نسخهٔ به‌روزشدهٔ رانا؛ جمع‌وجور و کم‌مصرف در میان سدان‌های داخلی.
+T|tu5p|TU5P||-|manual|۵ سرعته دستی|TU5P|TU5|1587|113|144|na|petrol|fwd|shahrebours|6.4
+M|reera|ikco|ری‌را|Reera|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|crossover|4334|1808|1638|2590|IKCO Reera|95|نخستین کراس‌اوور ملی ایران‌خودرو با موتور توربو و دستیارهای رانندگی.
+T|ef7p-tc|۱٫۷ توربو اتوماتیک|1403|-|automatic|۶ سرعته اتوماتیک|EF7PTC|EF7|1645|160|240|turbo|petrol|fwd|bamareera|7.4
+M|arisun-2|ikco|آریسان ۲|Arisun 2|ایران‌خودرو|گروه صنعتی ایران‌خودرو|iranian|pickup|||||IKCO Arisun|55|وانت سبک ایران‌خودرو؛ جانشین آریسان اول.
+T|xu7|دنده‌ای|1401|-|manual|۵ سرعته دستی|XU7|XU7|1761|||na|petrol||wiki|
+M|pride-111|saipa|پراید ۱۱۱|Pride 111|سایپا|گروه سایپا|iranian|hatchback|||||x|50|هاچ‌بک پنج‌درِ خانوادهٔ پراید.
+T|se|SE|||manual|۵ سرعته دستی||||||na|petrol|fwd||
+M|pride-131|saipa|پراید ۱۳۱|Pride 131|سایپا|گروه سایپا|iranian|sedan|||||x|58|سدان پرشمار خانوادهٔ پراید و یکی از رایج‌ترین خودروهای خیابان‌های ایران.
+T|se|SE|||manual|۵ سرعته دستی||||||na|petrol|fwd||
+M|pride-132|saipa|پراید ۱۳۲|Pride 132|سایپا|گروه سایپا|iranian|sedan|||||x|35|نسخهٔ سدان پراید با چهرهٔ متفاوت.
+T|sx|SX|||manual|۵ سرعته دستی||||||na|petrol|fwd||
+M|pride-141|saipa|پراید ۱۴۱|Pride 141|سایپا|گروه سایپا|iranian|hatchback|||||x|33|نسخهٔ پنج‌درِ پراید پیش از معرفی ۱۱۱.
+T|sx|SX|||manual|۵ سرعته دستی||||||na|petrol|fwd||
+M|pride-151|saipa|پراید ۱۵۱|Pride 151|سایپا|گروه سایپا|iranian|pickup|||||x|52|وانت سبک بر پایهٔ پراید که هنوز در بازار صفر قیمت‌گذاری می‌شود.
+T|gx|GX||-|manual|۵ سرعته دستی||||||na|petrol|||
+M|tiba|saipa|تیبا|Tiba|سایپا|گروه سایپا|iranian|sedan|4105|1635|1484|2410|Saipa Tiba|62|سدان اقتصادی سایپا که پایهٔ ساینا و کوییک شد.
+T|ex|EX|1388|1401|manual|۵ سرعته دستی|M15|M15||||na|petrol|fwd|wiki|
+M|tiba-2|saipa|تیبا ۲|Tiba 2|سایپا|گروه سایپا|iranian|hatchback|||||Saipa Tiba|60|نسخهٔ هاچ‌بک تیبا.
+T|ex|EX|1392|1401|manual|۵ سرعته دستی|M15|M15||||na|petrol|fwd|wiki|
+M|saina|saipa|ساینا|Saina|سایپا|گروه سایپا|iranian|sedan|4215|1663|1484|2415|Saipa Saina|83|سدان اقتصادی سایپا در دو نسخهٔ بنزینی و دوگانه‌سوز.
+T|ex|EX|1395||manual|۵ سرعته دستی|M15|M15|1500|||na|petrol|fwd|wiki|
+T|s|S||-|manual|۵ سرعته دستی|M15|M15|1500|||na|petrol|fwd|wiki|
+T|cng|دوگانه‌سوز||-|manual|۵ سرعته دستی|M15|M15|1500|||na|cng|fwd|wiki|
+M|quick|saipa|کوییک|Quik|سایپا|گروه سایپا|iranian|hatchback|4005|1688|1492|2412|Saipa Quik|92|هاچ‌بک کراس‌اوورنمای سایپا و از پرفروش‌ترین خودروهای بازار.
+T|base|دنده‌ای|1397||manual|۵ سرعته دستی|M15|M15|1503|||na|petrol|fwd|wiki|
+T|r|R|||manual|۵ سرعته دستی|M15|M15|1503|||na|petrol|fwd|wiki|
+T|s|S||-|manual|۵ سرعته دستی|M15|M15|1503|||na|petrol|fwd|wiki|
+T|gx|GX||-|manual|۵ سرعته دستی|M15GSI|M15|1497|91|137|na|petrol|fwd|m15gsi|
+T|gxr|GXR||-|manual|۵ سرعته دستی|M15GSI|M15|1497|91|137|na|petrol|fwd|m15gsi|
+M|shahin|saipa|شاهین|Shahin|سایپا|گروه سایپا|iranian|sedan|4460|1768|1501|2650|Saipa Shahin|94|سدان توربوی سایپا بر پلتفرم SP100.
+T|gl|GL|1399|-|manual|۵ سرعته دستی|M15TC|M15|1497|110|178|turbo|petrol|fwd|khodrologist|7.5
+T|g|G (سانروف)||-|manual|۵ سرعته دستی|M15TC|M15|1497|110|178|turbo|petrol|fwd|khodrologist|7.5
+T|at|اتوماتیک CVT|1402|-|automatic|CVT|M15TC|M15|1497|109|178|turbo|petrol|fwd|pedalshahin|7.5
+M|shahin-plus|saipa|شاهین پلاس|Shahin Plus|سایپا|گروه سایپا|iranian|sedan|4460|1768|1501|2650|Saipa Shahin|91|نسخهٔ پرچم‌دار شاهین با موتور تنفس طبیعی ۱۶ سوپاپ و گیربکس شش‌سرعته.
+T|at|اتوماتیک||-|automatic|۶ سرعته اتوماتیک|ME16|ME16|1578|||na|petrol|fwd|shahinspec|
+M|atlas|saipa|اطلس|Atlas|سایپا|گروه سایپا|iranian|hatchback|4020|1685|1540|2410|Saipa Atlas|86|جانشین کوییک با چهرهٔ تازه و موتور بازنگری‌شده.
+T|s|S|1402|-|manual|۵ سرعته دستی|M15GSI|M15|1497|91|137|na|petrol|fwd|m15gsi|
+T|gl|GL|1402|-|manual|۵ سرعته دستی|M15GSI|M15|1497|91|137|na|petrol|fwd|m15gsi|
+T|g|G|1402|-|manual|۵ سرعته دستی|M15GSI|M15|1497|91|137|na|petrol|fwd|m15gsi|
+M|sahand|saipa|سهند|Sahand|سایپا|گروه سایپا|iranian|sedan|||||x|72|سدان فیس‌لیفت‌شده بر پایهٔ ساینا.
+T|s|S||-|manual|۵ سرعته دستی|M15GSI|M15|1497|91|137|na|petrol|fwd|m15gsi|
+M|aria|saipa|آریا|Aria|سایپا|گروه سایپا|iranian|crossover|||||Saipa Aria|76|کراس‌اوور سایپا بر پلتفرم SP100.
+T|me16|۱٫۶ اتوماتیک|||automatic|۶ سرعته اتوماتیک|ME16|ME16|1578|||na|petrol|fwd|wiki|
+M|tondar-90|renault|تندر ۹۰|Tondar 90|پارس‌خودرو|گروه سایپا|assembled|sedan|||||x|66|نام ایرانی رنو لوگان که پارس‌خودرو و ایران‌خودرو هر دو تولید کردند.
+T|e2|E2|||manual|۵ سرعته دستی||||||na|petrol|fwd||
+M|sandero|renault|ساندرو|Sandero|پارس‌خودرو|گروه سایپا|assembled|hatchback|||||Dacia Sandero|54|هاچ‌بک هم‌خانوادهٔ تندر ۹۰.
+T|base|دنده‌ای|||manual|۵ سرعته دستی||||||na|petrol|fwd||
+T|stepway|استپ‌وی|||||||||||petrol|fwd||
+M|pars-nova|saipa|پارس نوآ|Pars Nova|پارس‌خودرو|گروه سایپا|iranian|sedan|||||x|56|محصول تازهٔ پارس‌خودرو؛ مشخصات فنی آن هنوز نیازمند سند رسمی است.
+T|base|دنده‌ای||-|manual||||||||unknown|fwd||
+M|h220|brilliance|برلیانس H220|Brilliance H220|پارس‌خودرو|گروه سایپا|assembled|hatchback|4190|1703|1482|2570|Brilliance H230|30|هاچ‌بک کوچک برلیانس.
+T|base|دنده‌ای|||manual|۵ سرعته دستی||||||na|petrol|fwd|wiki|
+M|h230|brilliance|برلیانس H230|Brilliance H230|پارس‌خودرو|گروه سایپا|assembled|sedan|4390|1703|1482|2570|Brilliance H230|31|سدان کوچک برلیانس.
+T|base|دنده‌ای|||manual|۵ سرعته دستی||||||na|petrol|fwd|wiki|
+M|h320|brilliance|برلیانس H320|Brilliance H320|پارس‌خودرو|گروه سایپا|assembled|hatchback|4210|1755|1460|2580|Brilliance H330|32|هاچ‌بک هم‌خانوادهٔ H330.
+T|base|اتوماتیک|1394|1399|automatic|۴ سرعته اتوماتیک||||||na|petrol|fwd|wiki|
+M|h330|brilliance|برلیانس H330|Brilliance H330|پارس‌خودرو|گروه سایپا|assembled|sedan|4510|1755|1460|2580|Brilliance H330|34|سدان برلیانس که از ۱۳۹۴ تا ۱۳۹۹ در ایران مونتاژ شد.
+T|base|اتوماتیک|1394|1399|automatic|۴ سرعته اتوماتیک||||||na|petrol|fwd|wiki|
+M|haima-s5|haima|هایما S5|Haima S5|ایران‌خودرو|گروه صنعتی ایران‌خودرو|assembled|crossover|||||Haima S5|75|کراس‌اوور مونتاژی ایران‌خودرو با همکاری هایما.
+T|pro|پرو||-|automatic||||||||petrol|fwd|wiki|
+M|haima-s7|haima|هایما S7|Haima S7|ایران‌خودرو|گروه صنعتی ایران‌خودرو|assembled|suv||1830|1740|2619|Haima 7|71|شاسی‌بلند هایما؛ نسخهٔ پرو از خط تولید خارج شده است.
+T|pro|پرو|||automatic|۶ سرعته اتوماتیک|||||||petrol|fwd|wiki|
+M|haima-8s|haima|هایما 8S|Haima 8S|ایران‌خودرو|گروه صنعتی ایران‌خودرو|assembled|suv|4565|1850|1682|2700|Haima 8S|79|شاسی‌بلند توربوی هایما.
+T|at|اتوماتیک||-|automatic|۶ سرعته اتوماتیک|||||||petrol|fwd|wiki|
+M|haima-7x|haima|هایما 7X|Haima 7X|ایران‌خودرو|گروه صنعتی ایران‌خودرو|assembled|mpv|4815|1874|1720|2860|Haima 7X|64|خودروی هفت‌نفرهٔ خانوادگی هایما.
+T|turbo|۱٫۶ توربو||-|automatic||||||||petrol|fwd|wiki|
+M|x22-pro|mvm|X22 پرو|MVM X22 Pro|مدیران خودرو|مدیران خودرو|assembled|crossover|4200|1760|1570|2555|Chery Tiggo 3x|77|کراس‌اوور کوچک مدیران‌خودرو بر پایهٔ چری تیگو 3x.
+T|mt|دنده‌ای|||manual|۵ سرعته دستی|||||||petrol|fwd|wiki|
+M|x33-cross|mvm|X33 کراس|MVM X33 Cross|مدیران خودرو|مدیران خودرو|assembled|crossover|||||Chery Tiggo 3|73|نسخهٔ امروزی X33 بر پایهٔ چری تیگو ۳.
+T|at|اتوماتیک||-|automatic|CVT|||||||petrol|fwd|wiki|
+M|x55-pro|mvm|X55 پرو|MVM X55 Pro|مدیران خودرو|مدیران خودرو|assembled|crossover|4338|1830|1645|2630|Chery Tiggo 5x|81|کراس‌اوور میان‌رده بر پایهٔ چری تیگو 5x.
+T|ie|IE||-|automatic||||||||petrol|fwd|wiki|
+M|mvm-315|mvm|۳۱۵|MVM 315|مدیران خودرو|مدیران خودرو|assembled|hatchback|4139|1686|1492|2527|Chery Fulwin 2|40|هاچ‌بک اقتصادی قدیمی مدیران‌خودرو.
+T|hatch|هاچ‌بک|||manual|۵ سرعته دستی|SQR477F||||||petrol|fwd|wiki|
+M|arrizo-5|chery|آریزو ۵|Chery Arrizo 5|مدیران خودرو|مدیران خودرو|assembled|sedan|4572|1825|1482|2670|Chery Arrizo 5|69|سدان چری که با نام‌های چری و ام‌وی‌ام در ایران عرضه شد.
+T|sport|توربو اسپرت FL|||automatic|CVT|E4T15B|ACTECO||||turbo|petrol|fwd|wiki|
+M|arrizo-6-gt|fownix|آریزو ۶ GT|Fownix Arrizo 6 GT|مدیران خودرو|مدیران خودرو|assembled|sedan||1825|1490|2670|Chery Arrizo 5 Plus|85|سدان اسپرت فونیکس بر پایهٔ چری آریزو.
+T|excellent|اکسلنت||-|automatic||||||||petrol|fwd|wiki|
+M|tiggo-7-pro-max|fownix|تیگو ۷ پرو مکس|Fownix Tiggo 7 Pro Max|مدیران خودرو|مدیران خودرو|assembled|crossover|4500|1842|1746|2670|Chery Tiggo 7|93|کراس‌اوور فونیکس با موتور ۱٫۶ توربو.
+T|awd|دو دیفرانسیل||-|automatic|۷ سرعته دوکلاچه|F4J16|ACTECO||197|290|turbo|petrol|awd|parkdouble|
+M|tiggo-8-pro-max|fownix|تیگو ۸ پرو مکس|Fownix Tiggo 8 Pro Max|مدیران خودرو|مدیران خودرو|assembled|suv|||||Chery Tiggo 8|89|شاسی‌بلند هفت‌نفرهٔ فونیکس.
+T|ie|IE||-|automatic||||||||petrol||wiki|
+M|fownix-fx|fownix|FX|Fownix FX|مدیران خودرو|مدیران خودرو|assembled|crossover||1830|||Omoda C5|87|کراس‌اوور کوپه‌مانند بر پایهٔ امودا C5.
+T|premium|پریمیوم تک‌دیفرانسیل||-|automatic||||||||petrol|fwd|wiki|
+M|xtrim-txl|xtrim|TXL|Xtrim TXL|مدیران خودرو|مدیران خودرو|assembled|suv|4775|||2800|Exeed TX|78|شاسی‌بلند لوکس اکستریم بر پایهٔ اکسید TXL.
+T|at|اتوماتیک||-|automatic|۷ سرعته دوکلاچه|||||||petrol||wiki|
+M|xtrim-vx|xtrim|VX|Xtrim VX|مدیران خودرو|مدیران خودرو|assembled|suv|4970|1940|1795|2900|Exeed VX|80|پرچم‌دار هفت‌نفرهٔ اکستریم.
+T|at|اتوماتیک||-|automatic||||||||petrol||wiki|
+M|xtrim-lx|xtrim|LX|Xtrim LX|مدیران خودرو|مدیران خودرو|assembled|crossover|4533|1848|1699|2670|Exeed LX|77|کوچک‌ترین عضو خانوادهٔ اکستریم.
+T|at|اتوماتیک||-|automatic||||||||petrol|fwd|wiki|
+M|fidelity-prime|fidelity|پرایم|Fidelity Prime|بهمن موتور|گروه بهمن|assembled|suv|4735|1900|1710|2720|Jetour X70|84|شاسی‌بلند پنج و هفت‌نفرهٔ بهمن‌موتور بر پایهٔ جتور X70.
+T|7s|هفت‌نفره|||automatic|۶ سرعته دوکلاچه||||155|230|turbo|petrol|fwd|betacup|8.1
+M|fidelity-prestige|fidelity|پرستیژ|Fidelity Prestige|بهمن موتور|گروه بهمن|assembled|suv|4724|1900|1720|2720|Jetour X70|82|نسخهٔ مجهزتر خانوادهٔ فیدلیتی.
+T|7s|هفت‌نفره||-|automatic||||||||petrol|fwd|artan|
+M|dignity-prime|dignity|پرایم|Dignity Prime|بهمن موتور|گروه بهمن|assembled|crossover|4685|1865|1645|2790|Fengon ix5|76|کراس‌اوور کوپهٔ بهمن‌موتور بر پایهٔ فنگون ix5.
+T|cvt|اتوماتیک|||automatic|CVT||||148|220|turbo|petrol|fwd|digikala|
+M|dignity-prestige|dignity|پرستیژ|Dignity Prestige|بهمن موتور|گروه بهمن|assembled|crossover|4760|1875|1655|2830|Fengon ix5|74|نسخهٔ دو لیتری توربوی دیگنیتی.
+T|at|اتوماتیک|||automatic|۶ سرعته اتوماتیک||||228|355|turbo|petrol|fwd|digikala|
+M|lamari-eama|lamari|ایما|Lamari Eama|آرین پارس موتور|آرین پارس موتور|assembled|crossover|4565|1860|1690|2715|Forthing T5 Evo|83|کراس‌اوور اسپرت بر پایهٔ فورتینگ T5 Evo.
+T|turbo|۱٫۵ توربو|||automatic|۷ سرعته دوکلاچه|4A95TD|4A9||||turbo|petrol|fwd|wiki|
+M|jac-j4|jac|J4|JAC J4|کرمان موتور|کرمان موتور|assembled|sedan|4435|1725|1505|2560|JAC Heyue A30|68|سدان اقتصادی کرمان‌موتور.
+T|cvt|اتوماتیک|1397|-|automatic|CVT||||||na|petrol|fwd|wiki|
+M|jac-s3|jac|S3|JAC S3|کرمان موتور|کرمان موتور|assembled|crossover|4325|1765||2560|JAC Refine S3|45|کراس‌اوور کوچک جک.
+T|at|اتوماتیک|||automatic||||||||petrol|fwd|wiki|
+M|kmc-j7|kmc|J7|KMC J7|کرمان موتور|کرمان موتور|assembled|sedan|4755|1820|1495|2760|Sehol A5|88|فست‌بک خوش‌فرم کرمان‌موتور؛ هم‌خانوادهٔ جک J7.
+T|at|اتوماتیک||-|automatic|CVT||||||turbo|petrol|fwd|wiki|
+M|kmc-x5|kmc|X5|KMC X5|کرمان موتور|کرمان موتور|assembled|crossover|4410|1800|1660|2620|Sehol X4|75|کراس‌اوور میان‌ردهٔ کرمان‌موتور.
+T|at|اتوماتیک||-|automatic||||||||petrol|fwd|wiki|
+M|kmc-t8|kmc|T8|KMC T8|کرمان موتور|کرمان موتور|assembled|pickup||1880|1830||JAC Shuailing T8|67|پیکاپ دوکابین کرمان‌موتور.
+T|mt|دنده‌ای||-|manual|۶ سرعته دستی|||||||petrol||wiki|
+M|cs35-plus|changan|CS35 پلاس|Changan CS35 Plus|سایپا|گروه سایپا|assembled|crossover|4335|1825|1660|2600|Changan CS35 Plus|72|کراس‌اوور چانگان مونتاژشده در سایپا.
+T|14t|۱٫۴ توربو||-|automatic|۷ سرعته دوکلاچه||||||turbo|petrol|fwd|wiki|
+M|cs55-plus|changan|CS55 پلاس|Changan CS55 Plus|سایپا|گروه سایپا|assembled|crossover||1865||2656|Changan CS55|80|کراس‌اوور چانگان با موتور ۱٫۵ توربو.
+T|15t|۱٫۵ توربو||-|automatic|۷ سرعته دوکلاچه|JL473ZQ7|NE||||turbo|petrol|fwd|wiki|
+M|cs75-plus|changan|CS75 پلاس|Changan CS75 Plus|چانگان|چانگان|imported|suv|||||Changan CS75|58|شاسی‌بلند میان‌ردهٔ چانگان.
+T|15t|۱٫۵ توربو|2024|-|automatic|۸ سرعته اتوماتیک|JL473ZQ7|NE||||turbo|petrol|fwd|wiki|
+M|uni-k|changan|UNI-K|Changan UNI-K|چانگان|چانگان|imported|suv|4865|1948||2890|Changan UNI-K|73|پرچم‌دار خانوادهٔ UNI.
+T|at|اتوماتیک|2020|-|automatic|۸ سرعته اتوماتیک|||||||petrol||wiki|
+M|uni-t|changan|UNI-T|Changan UNI-T|چانگان|چانگان|imported|crossover|4515|1870|1565|2710|Changan UNI-T|76|کراس‌اوور کوپه‌مانند چانگان.
+T|15t|۱٫۵ توربو|2020|-|automatic|۷ سرعته دوکلاچه|JL473ZQ7|NE||||turbo|petrol|fwd|wiki|
+M|swm-g01|swm|G01|SWM G01|فردا موتورز|فردا موتورز|assembled|suv|4610|1855|1725|2750|SWM G01|48|شاسی‌بلند خانوادگی SWM.
+T|at|اتوماتیک|||automatic|۶ سرعته اتوماتیک||||||turbo|petrol|fwd|wiki|
+M|swm-g05|swm|G05|SWM G05|فردا موتورز|فردا موتورز|assembled|suv|4710|1855|1770|2750|SWM G05|50|شاسی‌بلند هفت‌نفرهٔ SWM.
+T|at|اتوماتیک|||automatic|۶ سرعته اتوماتیک||||||turbo|petrol|fwd|wiki|
+M|lifan-x60|lifan|X60|Lifan X60|کرمان موتور|بم‌خودرو|assembled|crossover|4325|1790|1690|2600|Lifan X60|42|کراس‌اوور اقتصادی لیفان.
+T|at|اتوماتیک|||automatic|CVT|LFB479Q||||||petrol|fwd|wiki|
+M|lifan-x50|lifan|X50|Lifan X50|بم‌خودرو|بم‌خودرو|assembled|crossover|4100|1722|1540|2550|Lifan X50|36|کراس‌اوور کوچک لیفان، تولید ایران از ۱۳۹۴ تا ۱۳۹۷.
+T|mt|دنده‌ای|1394|1397|manual|۵ سرعته دستی|||||||petrol|fwd|wiki|
+M|dongfeng-h30|dongfeng|H30 کراس|Dongfeng H30 Cross|سایپا|گروه سایپا|assembled|hatchback||1740||2610|Aeolus S30|38|هاچ‌بک کراس دانگ‌فنگ.
+T|base|دنده‌ای|||manual|۵ سرعته دستی|||||||petrol|fwd|wiki|
+M|baic-x25|baic|سنوا X25|BAIC Senova X25|دیار خودرو|دیار خودرو|assembled|crossover|4110|1750|1545|2519|Senova X25|37|کراس‌اوور کوچک بایک.
+T|at|اتوماتیک|||automatic|۴ سرعته اتوماتیک|A151||||||petrol|fwd|wiki|
+M|baic-x7|baic|X7|Beijing X7|دیار خودرو|دیار خودرو|assembled|suv|4710|1892|1715|2800|Beijing X7|59|شاسی‌بلند توربوی پکن.
+T|at|اتوماتیک|||automatic|۷ سرعته دوکلاچه||||||turbo|petrol|fwd|wiki|
+M|gac-empow|gac|امپاو|GAC Empow|جی‌ای‌سی|جی‌ای‌سی|imported|sedan||1850||2736|Trumpchi Empow|65|سدان اسپرت GAC.
+T|15t|۱٫۵ توربو|2021|-|automatic|۷ سرعته دوکلاچه|4A15J2|||||turbo|petrol|fwd|wiki|
+M|gac-gs8|gac|GS8|GAC GS8|جی‌ای‌سی|جی‌ای‌سی|imported|suv|||||Trumpchi GS8|55|شاسی‌بلند بزرگ GAC.
+T|at|اتوماتیک|2016|-|automatic||||||||petrol||wiki|
+M|jetour-dashing|jetour|داشینگ|Jetour Dashing|جتور|چری|imported|crossover|4590|1900|1685|2720|Jetour Dashing|60|کراس‌اوور کوپه‌مانند جتور.
+T|dct|دوکلاچه|2022|-|automatic|۷ سرعته دوکلاچه|||||||petrol|fwd|wiki|
+M|haval-h6|haval|H6|Haval H6|هاوال|گریت‌وال|imported|suv|4653|1886|1730|2738|Haval H6|64|پرفروش‌ترین شاسی‌بلند هاوال در نسل سوم.
+T|15t|۱٫۵ توربو|2020|-|automatic|۷ سرعته دوکلاچه|GW4B15|EB||||turbo|petrol|fwd|wiki|
+M|haval-h9|haval|H9|Haval H9|هاوال|گریت‌وال|imported|suv|||||Haval H9|57|شاسی‌بلند بادی‌روی‌شاسی هاوال.
+T|20t|۲٫۰ توربو|2014|2024|automatic|۸ سرعته اتوماتیک||||||turbo|petrol|4wd|wiki|
+M|haval-jolion|haval|جولیون|Haval Jolion|هاوال|گریت‌وال|imported|crossover|4472|1841|1619|2700|Haval Jolion|53|کراس‌اوور شهری هاوال.
+T|15t|۱٫۵ توربو|2020|-|automatic|۷ سرعته دوکلاچه|GW4B15A|||||turbo|petrol|fwd|wiki|
+M|voleex-c30|greatwall|C30|Great Wall Voleex C30|گریت‌وال|گریت‌وال|imported|sedan|4452|1705|1480|2610|Great Wall Voleex C30|28|سدان اقتصادی گریت‌وال.
+T|base|دنده‌ای|2010|2016|manual|۵ سرعته دستی|GW4G15|||||na|petrol|fwd|wiki|
+M|wingle|greatwall|وینگل|Great Wall Wingle|گریت‌وال|گریت‌وال|imported|pickup|||||Great Wall Wingle|33|پیکاپ دوکابین گریت‌وال.
+T|24|۲٫۴ بنزینی|2006|-|manual|۶ سرعته دستی|4G69|Sirius||||na|petrol||wiki|
+M|mg-zs|mg|ZS|MG ZS|ام‌جی|SAIC|imported|crossover|4430|1818|1635|2610|MG ZS (crossover)|61|کراس‌اوور شهری ام‌جی.
+T|15|۱٫۵ لیتر|2024|-|automatic|CVT||||||na|petrol|fwd|wiki|
+M|mg-gt|mg|GT|MG GT|ام‌جی|SAIC|imported|sedan|||||MG GT|69|سدان اسپرت ام‌جی.
+T|at|اتوماتیک|2024|-|automatic||||||||petrol|fwd||
+M|mg-6|mg|6|MG6|ام‌جی|SAIC|imported|sedan||||2715|MG6 (automobile)|52|فست‌بک میان‌ردهٔ ام‌جی.
+T|20t|20T|2017|2026|automatic|۷ سرعته دوکلاچه|15E4E|||||turbo|petrol|fwd|wiki|
+M|emgrand|geely|امگرند|Geely Emgrand|جیلی|جیلی|imported|sedan|||||Geely Emgrand|43|سدان پرفروش جیلی با چند نسل پیاپی.
+T|base|اتوماتیک|||automatic||||||||petrol|fwd|wiki|
+M|byd-song-plus|byd|سانگ پلاس|BYD Song Plus|بی‌وای‌دی|بی‌وای‌دی|imported|suv||1890|1680|2765|BYD Song Plus|66|شاسی‌بلند پلاگین‌هیبرید بی‌وای‌دی.
+T|dmi|DM-i|2020|-|automatic|E-CVT|BYD476QC|||||na|phev|fwd|wiki|
+M|byd-qin-plus|byd|چین پلاس|BYD Qin Plus|بی‌وای‌دی|بی‌وای‌دی|imported|sedan|||||BYD Qin|49|سدان پلاگین‌هیبرید بی‌وای‌دی.
+T|dmi|DM-i|||automatic|E-CVT||||||na|phev|fwd|wiki|
+M|byd-han|byd|هان|BYD Han|بی‌وای‌دی|بی‌وای‌دی|imported|sedan||1910|1495|2920|BYD Han|56|سدان پرچم‌دار بی‌وای‌دی.
+T|ev|برقی|2020|-|automatic|تک‌سرعته||||||electric|electric||wiki|
+M|corolla|toyota|کرولا|Toyota Corolla|تویوتا|تویوتا|imported|sedan|||||Toyota Corolla (E210)|93|پرفروش‌ترین نام تاریخ خودروسازی در نسل دوازدهم.
+T|elite|الیت|2018|-|automatic||||||||petrol|fwd|wiki|
+M|camry|toyota|کمری|Toyota Camry|تویوتا|تویوتا|imported|sedan|||||Toyota Camry (XV70)|90|سدان بزرگ تویوتا؛ نشان دوام در بازار ایران.
+T|25|۲٫۵ لیتر|2017||automatic|۸ سرعته اتوماتیک|A25A-FKS|Dynamic Force||||na|petrol|fwd|wiki|
+M|yaris|toyota|یاریس|Toyota Yaris|تویوتا|تویوتا|imported|hatchback||||2550|Toyota Yaris (XP150)|63|هاچ‌بک شهری تویوتا.
+T|15|۱٫۵ لیتر|2013|-|automatic||2NR-FE|NR||||na|petrol|fwd|wiki|
+M|rav4|toyota|راوفور|Toyota RAV4|تویوتا|تویوتا|imported|suv||||2690|Toyota RAV4|91|شاسی‌بلند میان‌ردهٔ تویوتا در نسل پنجم.
+T|25|۲٫۵ لیتر|2018|2025|automatic||A25A-FKS|Dynamic Force||||na|petrol||wiki|
+M|prado|toyota|پرادو|Toyota Land Cruiser Prado|تویوتا|تویوتا|imported|suv||1980||2850|Toyota Land Cruiser Prado|86|شاسی‌بلند آفرود با بدنهٔ تازه در نسل ۲۵۰.
+T|24t|۲٫۴ توربو|2023|-|automatic|۸ سرعته اتوماتیک|T24A-FTS|Dynamic Force||||turbo|petrol|4wd|wiki|
+M|land-cruiser|toyota|لندکروز|Toyota Land Cruiser|تویوتا|تویوتا|imported|suv||1980|1945||Toyota Land Cruiser|94|نماد شاسی‌بلندهای تویوتا در نسل ۳۰۰.
+T|gxr|GXR 4.0|2021|-|automatic|۶ سرعته اتوماتیک|1GR-FE|GR||||na|petrol|4wd|wiki|
+M|hilux|toyota|هایلوکس|Toyota Hilux|تویوتا|تویوتا|imported|pickup|||||Toyota Hilux|70|پیکاپ سخت‌جان تویوتا.
+T|27|۲٫۷ بنزینی|2015|2025|automatic|۶ سرعته اتوماتیک|2TR-FE|TR||||na|petrol|4wd|wiki|
+M|accent|hyundai|اکسنت|Hyundai Accent|هیوندای|هیوندای موتور|imported|sedan|||||Hyundai Accent|59|سدان کوچک هیوندای.
+T|gen5|نسل پنجم|2017|2023|automatic||||||||petrol|fwd|wiki|
+M|elantra|hyundai|النترا|Hyundai Elantra|هیوندای|هیوندای موتور|imported|sedan|||||Hyundai Elantra|87|سدان فشردهٔ محبوب هیوندای.
+T|20|۲٫۰ لیتر|2020|-|automatic|CVT|G2.0 MPi|Smartstream||||na|petrol|fwd|wiki|
+M|sonata|hyundai|سوناتا|Hyundai Sonata|هیوندای|هیوندای موتور|imported|sedan|4900|1860|1445|2840|Hyundai Sonata|85|سدان میان‌ردهٔ هیوندای در نسل هشتم.
+T|20|۲٫۰ لیتر|2019|-|automatic|۶ سرعته اتوماتیک|G2.0 MPi|Smartstream||||na|petrol|fwd|wiki|
+M|tucson|hyundai|توسان|Hyundai Tucson|هیوندای|هیوندای موتور|imported|suv|||||Hyundai Tucson|88|شاسی‌بلند پرطرفدار هیوندای.
+T|base|اتوماتیک|2020||automatic||||||||petrol||wiki|
+M|santa-fe|hyundai|سانتافه|Hyundai Santa Fe|هیوندای|هیوندای موتور|imported|suv|4830|1900|||Hyundai Santa Fe|82|شاسی‌بلند خانوادگی هیوندای با طراحی جعبه‌ای.
+T|25t|۲٫۵ توربو|2023|-|automatic|۸ سرعته دوکلاچه|G2.5 T-GDi|Smartstream||||turbo|petrol||wiki|
+M|rio|kia|ریو|Kia Rio|کیا|هیوندای موتور|imported|hatchback||||2600|Kia Rio|61|هاچ‌بک شهری کیا؛ نسل نخست آن در ایران نیز مونتاژ شد.
+T|16|۱٫۶ لیتر|2017|2026|automatic|۶ سرعته اتوماتیک||||||na|petrol|fwd|wiki|
+M|cerato|kia|سراتو|Kia Cerato|کیا|هیوندای موتور|imported|sedan|4640|1800|1440|2700|Kia Forte|86|سدان کیا که در بازار جهانی فورته نام دارد.
+T|20|۲٫۰ لیتر|2018|2024|automatic|۶ سرعته اتوماتیک|2.0 L Nu MPi|Nu||||na|petrol|fwd|wiki|
+M|optima|kia|اپتیما (K5)|Kia Optima / K5|کیا|هیوندای موتور|imported|sedan|4905|1860|1445|2850|Kia K5|81|سدان میان‌ردهٔ کیا که از نسل پنجم با نام K5 عرضه می‌شود.
+T|20|۲٫۰ لیتر|2019|-|automatic|۶ سرعته اتوماتیک|G2.0 MPi|Smartstream||||na|petrol|fwd|wiki|
+M|sportage|kia|اسپورتیج|Kia Sportage|کیا|هیوندای موتور|imported|suv|4660|1865||2755|Kia Sportage|89|شاسی‌بلند میان‌ردهٔ کیا.
+T|20|۲٫۰ لیتر|2021|-|automatic|۶ سرعته اتوماتیک|G2.0 MPi|Smartstream||||na|petrol||wiki|
+M|sorento|kia|سورنتو|Kia Sorento|کیا|هیوندای موتور|imported|suv|4810|1900||2815|Kia Sorento|78|شاسی‌بلند سه‌ردیفهٔ کیا.
+T|25|۲٫۵ توربو|2020|-|automatic||G2.5 T-GDi|Smartstream||||turbo|petrol||wiki|
+M|x-trail|nissan|ایکس‌تریل|Nissan X-Trail|نیسان|نیسان|imported|suv|||||Nissan X-Trail|79|شاسی‌بلند خانوادگی نیسان.
+T|25|۲٫۵ لیتر|2021|-|automatic|CVT|PR25DD|PR||||na|petrol||wiki|
+M|qashqai|nissan|قشقایی|Nissan Qashqai|نیسان|نیسان|imported|crossover|4425|1838|1635|2666|Nissan Qashqai|62|کراس‌اوور نیسان که نامش از ایل قشقایی گرفته شده است.
+T|13t|۱٫۳ توربو|2021|-|automatic|CVT|HR13DDT|HR||||turbo|petrol||wiki|
+M|juke|nissan|جوک|Nissan Juke|نیسان|نیسان|imported|crossover|||||Nissan Juke|51|کراس‌اوور کوچک با طراحی متفاوت.
+T|f16|نسل دوم|2019||automatic|۷ سرعته دوکلاچه||||||turbo|petrol|fwd|wiki|
+M|civic|honda|سیویک|Honda Civic|هوندا|هوندا|imported|sedan|||||Honda Civic (eleventh generation)|84|سدان فشردهٔ هوندا با شخصیت راننده‌محور.
+T|15t|۱٫۵ توربو|2021|-|automatic|CVT|L15B7|L||||turbo|petrol|fwd|wiki|
+M|accord|honda|آکورد|Honda Accord|هوندا|هوندا|imported|sedan|4970|1860|1450|2830|Honda Accord|80|سدان بزرگ هوندا در نسل یازدهم.
+T|hybrid|۲٫۰ هیبرید|2023|-|automatic|e-CVT|LFC5|LF||||na|hybrid|fwd|wiki|
+M|cr-v|honda|CR-V|Honda CR-V|هوندا|هوندا|imported|suv||1866||2700|Honda CR-V (sixth generation)|83|شاسی‌بلند خانوادگی هوندا.
+T|15t|۱٫۵ توربو|2022|-|automatic|CVT|L15BE|L||||turbo|petrol||wiki|
+M|lancer|mitsubishi|لنسر|Mitsubishi Lancer|میتسوبیشی|میتسوبیشی|imported|sedan|||||Mitsubishi Lancer|58|سدان اسپرت‌نمای میتسوبیشی و آشنای خیابان‌های ایران.
+T|ex|EX نسل نهم|2007|2017|automatic|||||||na|petrol|fwd|wiki|
+M|asx|mitsubishi|ASX|Mitsubishi ASX|میتسوبیشی|میتسوبیشی|imported|crossover||||2670|Mitsubishi ASX|67|کراس‌اوور فشردهٔ میتسوبیشی.
+T|20|۲٫۰ لیتر|2010|-|automatic|CVT|4B11|4B1||||na|petrol||wiki|
+M|outlander|mitsubishi|اوتلندر|Mitsubishi Outlander|میتسوبیشی|میتسوبیشی|imported|suv||1862||2705|Mitsubishi Outlander|75|شاسی‌بلند سه‌ردیفهٔ میتسوبیشی.
+T|25|۲٫۵ لیتر|2021|-|automatic|CVT|PR25DD|PR||||na|petrol||wiki|
+M|pajero|mitsubishi|پاجرو|Mitsubishi Pajero|میتسوبیشی|میتسوبیشی|imported|suv|||||Mitsubishi Pajero|69|شاسی‌بلند آفرود نامدار میتسوبیشی.
+T|v80|نسل چهارم|2006|2021|automatic||||||||petrol|4wd|wiki|
+M|wrangler|jeep|رنگلر|Jeep Wrangler|جیپ|استلانتیس|imported|suv|||||Jeep Wrangler (JL)|77|آفرودر اصیل با درها و سقف جداشدنی.
+T|36|3.6 V6|2017|-|automatic|۸ سرعته اتوماتیک|3.6 L Pentastar|Pentastar||||na|petrol|4wd|wiki|
+M|cherokee|jeep|چروکی|Jeep Cherokee|جیپ|استلانتیس|imported|suv|||||Jeep Cherokee (KL)|46|شاسی‌بلند میان‌ردهٔ جیپ.
+T|kl|KL|2013|2023|automatic|۹ سرعته اتوماتیک|3.2 L Chrysler Pentastar|Pentastar||||na|petrol|4wd|wiki|
+M|grand-cherokee|jeep|گرند چروکی|Jeep Grand Cherokee|جیپ|استلانتیس|imported|suv|||||Jeep Grand Cherokee|72|شاسی‌بلند لوکس جیپ در نسل پنجم.
+T|36|3.6 V6|2021|-|automatic|۸ سرعته اتوماتیک|3.6 L Pentastar|Pentastar||||na|petrol|4wd|wiki|
+M|compass|jeep|کامپس|Jeep Compass|جیپ|استلانتیس|imported|crossover|4552|1928|1675|2795|Jeep Compass|44|کوچک‌ترین کراس‌اوور بین‌المللی جیپ.
+T|base|نسل سوم|2025|-|automatic||||||||petrol||wiki|
+M|mustang|ford|ماستنگ|Ford Mustang|فورد|فورد|imported|coupe|4810||||Ford Mustang (seventh generation)|86|کوپهٔ آمریکایی با موتور V8 تنفس طبیعی.
+T|gt|GT|2023|-|automatic|۱۰ سرعته اتوماتیک|5.0 L Coyote|Coyote||||na|petrol|rwd|wiki|
+M|focus|ford|فوکوس|Ford Focus|فورد|فورد|imported|hatchback|4378|1825|1454|2700|Ford Focus (fourth generation)|47|هاچ‌بک اروپایی فورد.
+T|10t|۱٫۰ اکوبوست|2018|2025|manual|۶ سرعته دستی|EcoBoost (Fox)|EcoBoost||||turbo|petrol|fwd|wiki|
+M|fiesta|ford|فیستا|Ford Fiesta|فورد|فورد|imported|hatchback|4069|1735|1484||Ford Fiesta|36|هاچ‌بک کوچک فورد.
+T|mk7|نسل هفتم|2017|2023|manual||||||||petrol|fwd|wiki|
+M|explorer|ford|اکسپلورر|Ford Explorer|فورد|فورد|imported|suv|||||Ford Explorer|54|شاسی‌بلند سه‌ردیفهٔ فورد.
+T|23t|2.3 EcoBoost|2019|-|automatic|۱۰ سرعته اتوماتیک|2.3 L EcoBoost|EcoBoost||||turbo|petrol||wiki|
+M|camaro|chevrolet|کامارو|Chevrolet Camaro|شورولت|جنرال موتورز|imported|coupe|||||Chevrolet Camaro (sixth generation)|74|رقیب همیشگی ماستنگ در نسل ششم.
+T|ss|SS|2015|2023|automatic||LT1|Gen V Small Block||||na|petrol|rwd|wiki|
+M|cruze|chevrolet|کروز|Chevrolet Cruze|شورولت|جنرال موتورز|imported|sedan|||||Chevrolet Cruze|33|سدان فشردهٔ شورولت.
+T|d2|نسل دوم|2016||automatic||||||||petrol|fwd|wiki|
+M|malibu|chevrolet|مالیبو|Chevrolet Malibu|شورولت|جنرال موتورز|imported|sedan|||||Chevrolet Malibu|41|سدان میان‌ردهٔ شورولت.
+T|15t|۱٫۵ توربو|2015|2024|automatic||1.5 L EcoTec|Ecotec||||turbo|petrol|fwd|wiki|
+M|tahoe|chevrolet|تاهو|Chevrolet Tahoe|شورولت|جنرال موتورز|imported|suv|||||Chevrolet Tahoe|52|شاسی‌بلند بزرگ آمریکایی.
+T|rst|RST|2020|-|automatic|۱۰ سرعته اتوماتیک||||||na|petrol||wiki|
+M|golf|volkswagen|گلف|Volkswagen Golf|فولکس‌واگن|گروه فولکس‌واگن|imported|hatchback|4284|1789|1456|2636|Volkswagen Golf Mk8|79|معیار هاچ‌بک‌های خانوادگی در نسل هشتم.
+T|15t|1.5 TSI|2019|-|automatic|۷ سرعته DSG|EA211 Evo|EA211||||turbo|petrol|fwd|wiki|
+M|passat|volkswagen|پاسات|Volkswagen Passat|فولکس‌واگن|گروه فولکس‌واگن|imported|sedan|4767|1832|1456||Volkswagen Passat (B8)|64|سدان بزرگ فولکس‌واگن در نسل B8.
+T|18t|1.8 TSI|2014|2021|automatic|DSG|EA888|EA888||||turbo|petrol|fwd|wiki|
+M|tiguan|volkswagen|تیگوان|Volkswagen Tiguan|فولکس‌واگن|گروه فولکس‌واگن|imported|suv||1842|1640|2681|Volkswagen Tiguan|77|شاسی‌بلند آلمانی در نسل سوم.
+T|20t|2.0 TSI|2023|-|automatic|۷ سرعته DSG|2.0 L TSI|EA888||||turbo|petrol||wiki|
+M|jetta|volkswagen|جتا|Volkswagen Jetta|فولکس‌واگن|گروه فولکس‌واگن|imported|sedan|4702|1799|1459|2686|Volkswagen Jetta (A7)|65|سدان فشردهٔ فولکس‌واگن.
+T|14t|1.4 TSI|2018|-|automatic|۸ سرعته اتوماتیک|1.4 L TSI|EA211||||turbo|petrol|fwd|wiki|
+M|s60|volvo|S60|Volvo S60|ولوو|جیلی|imported|sedan|4761|1850|1431|2872|Volvo S60|60|سدان اسکاندیناوی با تمرکز بر ایمنی.
+T|t5|T5|2018|2024|automatic|۸ سرعته اتوماتیک|VEP4|VEP||||turbo|petrol||wiki|
+M|s90|volvo|S90|Volvo S90|ولوو|جیلی|imported|sedan|4963|1890|||Volvo S90|59|سدان لوکس ولوو.
+T|t5|T5|2016|-|automatic|۸ سرعته اتوماتیک||||||turbo|petrol||wiki|
+M|xc60|volvo|XC60|Volvo XC60|ولوو|جیلی|imported|suv||1902|1658|2865|Volvo XC60|71|شاسی‌بلند میان‌ردهٔ ولوو.
+T|t5|T5|2017|-|automatic|۸ سرعته اتوماتیک|B4204T|VEP||||turbo|petrol|awd|wiki|
+M|xc90|volvo|XC90|Volvo XC90|ولوو|جیلی|imported|suv|||||Volvo XC90|74|شاسی‌بلند هفت‌نفرهٔ پرچم‌دار ولوو.
+T|t8|T8 پلاگین‌هیبرید|2014|-|automatic|۸ سرعته اتوماتیک||||||turbo|phev|awd|wiki|
+M|defender|landrover|دیفندر|Land Rover Defender|لندرور|تاتا موتورز|imported|suv||2008|||Land Rover Defender (L663)|82|بازتعریف یک آفرودر افسانه‌ای.
+T|110|110|2019|-|automatic|۸ سرعته اتوماتیک||||||turbo|petrol|4wd|wiki|
+M|discovery|landrover|دیسکاوری|Land Rover Discovery|لندرور|تاتا موتورز|imported|suv||2000|1888|2923|Land Rover Discovery|63|شاسی‌بلند هفت‌نفرهٔ همه‌کاره.
+T|30|3.0 I6|2020|-|automatic|۸ سرعته اتوماتیک|AJ300|Ingenium||||turbo|petrol|4wd|wiki|
+M|range-rover|landrover|رنجروور|Range Rover|لندرور|تاتا موتورز|imported|suv|5052||1870||Range Rover (L460)|90|معیار شاسی‌بلند لوکس در نسل L460.
+T|p400|3.0 I6|2022|-|automatic|۸ سرعته اتوماتیک|AJ300|Ingenium||||turbo|petrol|4wd|wiki|
+M|lexus-es|lexus|ES|Lexus ES|لکسوس|تویوتا|imported|sedan|||||Lexus ES|78|سدان لوکس آرام لکسوس.
+T|350|350|2018|2025|automatic|۸ سرعته اتوماتیک|2GR-FKS|GR||||na|petrol|fwd|wiki|
+M|lexus-is|lexus|IS|Lexus IS|لکسوس|تویوتا|imported|sedan|4710|||2800|Lexus IS|70|سدان اسپرت لکسوس.
+T|300|300|2020|-|automatic||8AR-FTS|AR||||turbo|petrol|rwd|wiki|
+M|lexus-rx|lexus|RX|Lexus RX|لکسوس|تویوتا|imported|suv|4890|1920||2850|Lexus RX|84|شاسی‌بلند لوکس پرطرفدار لکسوس.
+T|350|350|2022|-|automatic|۸ سرعته اتوماتیک|T24A-FTS|Dynamic Force||||turbo|petrol||wiki|
+M|lexus-nx|lexus|NX|Lexus NX|لکسوس|تویوتا|imported|suv||1865||2690|Lexus NX|76|شاسی‌بلند فشردهٔ لکسوس.
+T|350|350|2021|-|automatic|۸ سرعته اتوماتیک|T24A-FTS|Dynamic Force||||turbo|petrol||wiki|
+M|lexus-lx|lexus|LX|Lexus LX|لکسوس|تویوتا|imported|suv||1990||2850|Lexus LX|88|پرچم‌دار شاسی‌بلندهای لکسوس.
+T|600|600|2021|-|automatic|۱۰ سرعته اتوماتیک|V35A-FTS|Dynamic Force||||turbo|petrol|4wd|wiki|
+M|porsche-911|porsche|911|Porsche 911|پورشه|گروه فولکس‌واگن|imported|coupe||||2450|Porsche 911 (992)|80|کوپهٔ موتورعقب که شش دهه تکامل یافته است.
+T|carrera|کررا|2019|-|automatic|۸ سرعته PDK|MDC.K|Flat-6||||turbo|petrol|rwd|wiki|
+M|cayenne|porsche|کاین|Porsche Cayenne|پورشه|گروه فولکس‌واگن|imported|suv|||||Porsche Cayenne|85|شاسی‌بلند اسپرت پورشه.
+T|e3|نسل سوم|2017|-|automatic|۸ سرعته تیپ‌ترونیک||||||turbo|petrol|awd|wiki|
+M|macan|porsche|ماکان|Porsche Macan|پورشه|گروه فولکس‌واگن|imported|suv|4784|1938|1622||Porsche Macan|83|نسل دوم ماکان که تمام‌برقی شده است.
+T|ev|برقی|2024|-|automatic|تک‌سرعته||||||electric|electric||wiki|
+M|panamera|porsche|پانامرا|Porsche Panamera|پورشه|گروه فولکس‌واگن|imported|sedan|5052|1937|1423|2950|Porsche Panamera|87|گرن‌توریزموی چهاردر پورشه.
+T|g3|نسل سوم|2023|-|automatic|۸ سرعته PDK||||||turbo|petrol||wiki|
+M|logan|renault|لوگان|Renault Logan|رنو|رنو|imported|sedan|||||Dacia Logan|39|سدان اقتصادی رنو؛ در ایران با نام تندر ۹۰ شناخته می‌شود.
+T|gen3|نسل سوم|2020|-|manual||||||||petrol|fwd|wiki|
+M|duster|renault|داستر|Renault Duster|رنو|رنو|imported|suv|4343|1829|1660|2657|Dacia Duster|68|کراس‌اوور سخت‌جان و مقرون‌به‌صرفه.
+T|13t|۱٫۳ توربو|2023|-|automatic|EDC|H5Ht|H5H||||turbo|petrol||wiki|
+M|megane|renault|مگان|Renault Megane|رنو|رنو|imported|hatchback|4359|1814||2669|Renault Mégane|50|هاچ‌بک رنو؛ نسل دوم آن در پارس‌خودرو مونتاژ می‌شد.
+T|mk4|نسل چهارم|2015|2024|automatic|EDC|H5Ht|H5H||||turbo|petrol|fwd|wiki|
+M|koleos|renault|کولئوس|Renault Koleos|رنو|رنو|imported|suv|||||Renault Koleos|57|شاسی‌بلند رنو با سابقهٔ واردات به ایران.
+T|gen2|نسل دوم|2016|2024|automatic|CVT||||||na|petrol||wiki|
+M|bmw-3|bmw|سری ۳|BMW 3 Series|بی‌ام‌و|بی‌ام‌و|imported|sedan|4709|1827|1442|2851|BMW 3 Series (G20)|89|سدان اسپرت مرجع بازار.
+T|320i|320i|2018|2026|automatic|۸ سرعته اتوماتیک|B48|B48||||turbo|petrol|rwd|wiki|
+M|bmw-5|bmw|سری ۵|BMW 5 Series|بی‌ام‌و|بی‌ام‌و|imported|sedan|5060|1900|1515|2995|BMW 5 Series (G60)|86|سدان مدیریتی بی‌ام‌و در نسل G60.
+T|520i|520i|2023|-|automatic|۸ سرعته اتوماتیک|B48|B48||||turbo|petrol|rwd|wiki|
+M|bmw-x5|bmw|X5|BMW X5|بی‌ام‌و|بی‌ام‌و|imported|suv|4935|2004|1765|2975|BMW X5 (G05)|88|شاسی‌بلند لوکس بی‌ام‌و.
+T|40i|xDrive40i|2018|-|automatic|۸ سرعته اتوماتیک|B58|B58||||turbo|petrol|awd|wiki|
+M|c-class|mercedes|کلاس C|Mercedes-Benz C-Class|مرسدس‌بنز|گروه مرسدس‌بنز|imported|sedan|4751|1820|1438|2865|Mercedes-Benz C-Class (W206)|87|سدان لوکس فشردهٔ مرسدس.
+T|c200|C 200|2021|-|automatic|۹ سرعته اتوماتیک|M254|M254||||turbo|petrol|rwd|wiki|
+M|e-class|mercedes|کلاس E|Mercedes-Benz E-Class|مرسدس‌بنز|گروه مرسدس‌بنز|imported|sedan|4949|1880|1480|2961|Mercedes-Benz E-Class (W214)|85|سدان مدیریتی مرسدس در نسل W214.
+T|e300|E 300|2023|-|automatic|۹ سرعته اتوماتیک|M 254|M254||||turbo|petrol||wiki|
+M|s-class|mercedes|کلاس S|Mercedes-Benz S-Class|مرسدس‌بنز|گروه مرسدس‌بنز|imported|sedan|5179|1954|1503|3106|Mercedes-Benz S-Class|92|سدانی که فناوری فردا را زودتر از همه نشان می‌دهد.
+T|v223|نسل هفتم|2020|-|automatic|۹ سرعته اتوماتیک||||||turbo|petrol||wiki|
+M|glc|mercedes|GLC|Mercedes-Benz GLC|مرسدس‌بنز|گروه مرسدس‌بنز|imported|suv|4716|1890|1640|2888|Mercedes-Benz GLC|80|شاسی‌بلند میان‌ردهٔ مرسدس.
+T|300|GLC 300|2022|-|automatic|۹ سرعته اتوماتیک|M254|M254||||turbo|petrol|awd|wiki|
+M|audi-a3|audi|A3|Audi A3|آئودی|گروه فولکس‌واگن|imported|sedan|4495|1816|1425||Audi A3|66|سدان فشردهٔ آئودی.
+T|15t|1.5 TFSI|2020|-|automatic|۷ سرعته S tronic|EA211|EA211||||turbo|petrol|fwd|wiki|
+M|audi-a4|audi|A4|Audi A4|آئودی|گروه فولکس‌واگن|imported|sedan||||2820|Audi A4|73|سدان لوکس آئودی در نسل B9.
+T|20t|2.0 TFSI|2015|2025|automatic|۷ سرعته S tronic|2.0L TFSI|EA888||||turbo|petrol||wiki|
+M|audi-q5|audi|Q5|Audi Q5|آئودی|گروه فولکس‌واگن|imported|suv|4717|1900|1647|2819|Audi Q5|75|شاسی‌بلند میان‌ردهٔ آئودی.
+T|20t|2.0 TFSI|2024|-|automatic|۷ سرعته S tronic|2.0 L TFSI|EA888||||turbo|petrol|awd|wiki|
+M|mazda-3|mazda|مزدا ۳|Mazda3|مزدا|مزدا|imported|sedan|4660|1795||2725|Mazda3|81|سدان و هاچ‌بک خوش‌ساخت مزدا؛ نسل‌های پیشین آن در ایران نیز مونتاژ شدند.
+T|20|۲٫۰ لیتر|2019|-|automatic|۶ سرعته اتوماتیک|PE-VPS|Skyactiv-G||||na|petrol|fwd|wiki|
+M|cx-5|mazda|CX-5|Mazda CX-5|مزدا|مزدا|imported|crossover|||||Mazda CX-5|71|کراس‌اوور میان‌ردهٔ مزدا.
+T|25|۲٫۵ لیتر|2017|2025|automatic|۶ سرعته اتوماتیک|PY-VPS|Skyactiv-G||||na|petrol||wiki|
+M|vitara|suzuki|ویتارا|Suzuki Vitara|سوزوکی|سوزوکی|imported|crossover|4175|1775|1610|2500|Suzuki Vitara|67|کراس‌اوور کوچک سوزوکی؛ گرند ویتارای نسل پیش در ایران مونتاژ شد.
+T|14t|۱٫۴ بوسترجت|2015|-|automatic|۶ سرعته اتوماتیک|K14C|K14||||turbo|petrol||wiki|
+M|kizashi|suzuki|کیزاشی|Suzuki Kizashi|سوزوکی|سوزوکی|imported|sedan|4650|1820|1480|2700|Suzuki Kizashi|40|سدان کم‌شمار و خوش‌رانش سوزوکی.
+T|24|۲٫۴ لیتر|2009|2015|automatic|CVT||||||na|petrol||wiki|
+M|fiat-500|fiat|500|Fiat 500|فیات|استلانتیس|imported|hatchback|||||Fiat 500 (2007)|42|شهری نوستالژیک ایتالیایی.
+T|base|هاچ‌بک|2007||||||||||petrol|fwd|wiki|
+M|tipo|fiat|تیپو|Fiat Tipo|فیات|استلانتیس|imported|sedan|4532|1792|1497|2638|Fiat Tipo (2015)|38|سدان خانوادگی فیات.
+T|16|۱٫۶ لیتر|2015|2026|automatic||E.torQ|E.torQ||||na|petrol|fwd|wiki|
+M|citroen-c3|citroen|C3|Citroën C3|سیتروئن|استلانتیس|imported|hatchback|4015|1813|1577|2540|Citroën C3|48|هاچ‌بک راحت سیتروئن؛ نسل سوم آن در سایپا سیتروئن مونتاژ شد.
+T|12|۱٫۲ لیتر|2024|-|manual||EB2FAMK|EB2|||||petrol|fwd|wiki|
+M|citroen-c5|citroen|C5|Citroën C5|سیتروئن|استلانتیس|imported|sedan|4779|1860|1455|2815|Citroën C5|45|سدان نرم و راحت سیتروئن.
+T|20|۲٫۰ لیتر|2008|2021|automatic||EW10|EW||||na|petrol|fwd|wiki|
+M|xantia|citroen|زانتیا|Citroën Xantia|سایپا|گروه سایپا|assembled|hatchback|4440|1755|1380|2740|Citroën Xantia|53|سیتروئن خاطره‌انگیز با تعلیق هیدرولیک که از ۱۳۸۰ تا ۱۳۸۹ در ایران تولید شد.
+T|20|۲٫۰ لیتر|1380|1389|manual||||||||petrol|fwd|wiki|
+M|jaguar-xf|jaguar|XF|Jaguar XF|جگوار|تاتا موتورز|imported|sedan|4969|1880|1457|2960|Jaguar XF (X260)|47|سدان اسپرت بریتانیایی.
+T|20t|۲٫۰ توربو|2015|2024|automatic|۸ سرعته اتوماتیک|2.0-litre Ingenium|Ingenium||||turbo|petrol||wiki|
+M|f-pace|jaguar|F-Pace|Jaguar F-Pace|جگوار|تاتا موتورز|imported|suv|4747|2071|1664|2874|Jaguar F-Pace|51|نخستین شاسی‌بلند تاریخ جگوار.
+T|20t|۲٫۰ توربو|2016|2025|automatic|۸ سرعته اتوماتیک|2.0 L Ingenium|Ingenium||||turbo|petrol|awd|wiki|
+M|forester|subaru|فارستر|Subaru Forester|سوبارو|سوبارو|imported|suv|4655|1828|1730|2670|Subaru Forester|46|کراس‌اوور چهارچرخ محرک با موتور تخت.
+T|25|۲٫۵ لیتر|2024|-|automatic|CVT|FB25|FB||||na|petrol|awd|wiki|
+M|outback|subaru|اوت‌بک|Subaru Outback|سوبارو|سوبارو|imported|suv|4869|1880||2745|Subaru Outback|43|همسفر جاده و خاک.
+T|25|۲٫۵ لیتر|2025|-|automatic|CVT|FB25D|FB||||na|petrol|awd|wiki|
+M|astra|opel|آسترا|Opel Astra|اوپل|استلانتیس|imported|hatchback|4374||1441|2675|Opel Astra|44|هاچ‌بک آلمانی در نسل ششم.
+T|12t|۱٫۲ توربو|2021|-|automatic|۸ سرعته اتوماتیک|EB2ADT|EB2||||turbo|petrol|fwd|wiki|
+M|insignia|opel|اینسیگنیا|Opel Insignia|اوپل|استلانتیس|imported|sedan|||||Opel Insignia|37|سدان بزرگ اوپل.
+T|b|نسل دوم|2017|2022|automatic||||||||petrol||wiki|
+M|octavia|skoda|اکتاویا|Škoda Octavia|اشکودا|گروه فولکس‌واگن|imported|sedan|4689|1829|1470||Škoda Octavia|62|لیفت‌بک جادار اشکودا.
+T|14t|1.4 TSI|2019|-|automatic|DSG|1.4 L TSI|EA211||||turbo|petrol|fwd|wiki|
+M|superb|skoda|سوپرب|Škoda Superb|اشکودا|گروه فولکس‌واگن|imported|sedan|4904|1849||2841|Škoda Superb|61|لیفت‌بک بزرگ با فضای پای مثال‌زدنی.
+T|20t|2.0 TSI|2023|-|automatic|۷ سرعته DSG|2.0 L TSI|EA888||||turbo|petrol||wiki|
+M|peugeot-2008|peugeot|۲۰۰۸|Peugeot 2008|پژو|استلانتیس|imported|crossover|4300|1815|1550|2605|Peugeot 2008|70|کراس‌اوور پژو؛ نسل نخست آن را ایکاپ در ایران تولید کرد.
+T|12t|۱٫۲ پیورتک|2019|-|automatic|۸ سرعته اتوماتیک|EB2ADT|EB2||||turbo|petrol|fwd|wiki|
+M|peugeot-508|peugeot|۵۰۸|Peugeot 508|پژو|استلانتیس|imported|sedan|4750|1859|1403|2795|Peugeot 508|63|فست‌بک بزرگ پژو.
+T|16t|۱٫۶ پیورتک|2018|2025|automatic|۸ سرعته اتوماتیک|EP6FDT|EP6||||turbo|petrol|fwd|wiki|

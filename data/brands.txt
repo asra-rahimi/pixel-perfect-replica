@@ -1,0 +1,53 @@
+ikco|ایران‌خودرو|Iran Khodro|ایران|iranian|گروه صنعتی ایران‌خودرو|ikco|بزرگ‌ترین خودروساز ایران؛ سازندهٔ سمند، دنا، تارا و ری‌را.
+saipa|سایپا|SAIPA|ایران|iranian|گروه سایپا|saipa|دومین خودروساز بزرگ کشور؛ از پراید تا شاهین و آریا.
+peugeot|پژو|Peugeot|فرانسه|international|استلانتیس|peugeot|برند فرانسوی که محبوب‌ترین مدل‌هایش سال‌ها در ایران‌خودرو تولید شد.
+toyota|تویوتا|Toyota|ژاپن|international|تویوتا|toyota|نماد دوام و ارزش فروش مجدد.
+hyundai|هیوندای|Hyundai|کره جنوبی|international|هیوندای موتور|hyundai|
+kia|کیا|Kia|کره جنوبی|international|هیوندای موتور|kia|
+nissan|نیسان|Nissan|ژاپن|international|نیسان|nissan|
+honda|هوندا|Honda|ژاپن|international|هوندا|honda|
+mitsubishi|میتسوبیشی|Mitsubishi|ژاپن|international|میتسوبیشی|mitsubishi|
+mazda|مزدا|Mazda|ژاپن|international|مزدا|mazda|
+suzuki|سوزوکی|Suzuki|ژاپن|international|سوزوکی|suzuki|
+subaru|سوبارو|Subaru|ژاپن|international|سوبارو|subaru|
+lexus|لکسوس|Lexus|ژاپن|international|تویوتا|lexus|شاخهٔ لوکس تویوتا.
+porsche|پورشه|Porsche|آلمان|international|گروه فولکس‌واگن|porsche|
+bmw|بی‌ام‌و|BMW|آلمان|international|بی‌ام‌و|bmw|
+mercedes|مرسدس‌بنز|Mercedes-Benz|آلمان|international|گروه مرسدس‌بنز|mercedes-benz|
+audi|آئودی|Audi|آلمان|international|گروه فولکس‌واگن|audi|
+volkswagen|فولکس‌واگن|Volkswagen|آلمان|international|گروه فولکس‌واگن|volkswagen|
+opel|اوپل|Opel|آلمان|international|استلانتیس|opel|
+volvo|ولوو|Volvo|سوئد|international|جیلی|volvo|
+landrover|لندرور|Land Rover|بریتانیا|international|تاتا موتورز|land-rover|
+jaguar|جگوار|Jaguar|بریتانیا|international|تاتا موتورز|jaguar|
+renault|رنو|Renault|فرانسه|international|رنو|renault|
+citroen|سیتروئن|Citroën|فرانسه|international|استلانتیس|citroen|
+fiat|فیات|Fiat|ایتالیا|international|استلانتیس|fiat|
+skoda|اشکودا|Škoda|جمهوری چک|international|گروه فولکس‌واگن|skoda|
+jeep|جیپ|Jeep|آمریکا|international|استلانتیس|jeep|
+ford|فورد|Ford|آمریکا|international|فورد|ford|
+chevrolet|شورولت|Chevrolet|آمریکا|international|جنرال موتورز|chevrolet|
+mvm|ام‌وی‌ام|MVM|ایران|iran_market|مدیران خودرو||برند اقتصادی مدیران‌خودرو بر پایهٔ محصولات چری.
+fownix|فونیکس|Fownix|ایران|iran_market|مدیران خودرو||برند میان‌ردهٔ مدیران‌خودرو.
+xtrim|اکستریم|Xtrim|ایران|iran_market|مدیران خودرو||برند لوکس مدیران‌خودرو بر پایهٔ اکسید.
+chery|چری|Chery|چین|iran_market|چری|chery|
+fidelity|فیدلیتی|Fidelity|ایران|iran_market|گروه بهمن||نام تجاری بهمن‌موتور.
+dignity|دیگنیتی|Dignity|ایران|iran_market|گروه بهمن||نام تجاری بهمن‌موتور.
+lamari|لاماری|Lamari|ایران|iran_market|آرین پارس موتور||
+kmc|کی‌ام‌سی|KMC|ایران|iran_market|کرمان موتور||
+jac|جک|JAC|چین|iran_market|جک|jac|
+haima|هایما|Haima|چین|iran_market|هایما|haima|
+dongfeng|دانگ‌فنگ|Dongfeng|چین|iran_market|دانگ‌فنگ|dongfeng|
+brilliance|برلیانس|Brilliance|چین|iran_market|برلیانس|brilliance|
+lifan|لیفان|Lifan|چین|iran_market|لیفان|lifan|
+swm|اس‌دبلیوام|SWM|چین|iran_market|فردا موتورز||
+baic|بایک|BAIC|چین|iran_market|بایک|baic-motor|
+gac|جی‌ای‌سی|GAC|چین|iran_market|جی‌ای‌سی|gac-group|
+jetour|جتور|Jetour|چین|iran_market|چری|jetour|
+lucano|لوکانو|Lucano|ایران|iran_market|||نام تجاری تازه در بازار ایران؛ مشخصات فنی محصولات آن هنوز با سند معتبر تطبیق داده نشده است.
+changan|چانگان|Changan|چین|iran_market|چانگان|changan|
+byd|بی‌وای‌دی|BYD|چین|iran_market|بی‌وای‌دی|byd|
+geely|جیلی|Geely|چین|iran_market|جیلی|geely|
+mg|ام‌جی|MG|بریتانیا / چین|iran_market|SAIC|mg|
+greatwall|گریت‌وال|Great Wall|چین|iran_market|گریت‌وال|great-wall|
+haval|هاوال|Haval|چین|iran_market|گریت‌وال|haval|
