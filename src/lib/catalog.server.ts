@@ -51,7 +51,16 @@ async function all<T>(
   }
 }
 
+/** When PY_API_URL is set, the catalogue comes from the Python backend in backend/. */
+async function fromPython<T>(path: string): Promise<T | null> {
+  const res = await fetch(`${process.env["PY_API_URL"]}${path}`);
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`Python API answered ${res.status}`);
+  return (await res.json()) as T;
+}
+
 export async function loadCatalog(): Promise<Catalog> {
+  if (process.env["PY_API_URL"]) return (await fromPython<Catalog>("/api/catalog"))!;
   const db = publicDb();
   const [brands, cars, prices] = await Promise.all([
     db.from("brands").select("*").order("sort_order"),
@@ -84,6 +93,7 @@ export async function loadCar(
   similar: Car[];
 } | null> {
   if (!/^[a-z0-9-]{1,80}$/.test(slug)) return null;
+  if (process.env["PY_API_URL"]) return fromPython(`/api/cars/${slug}`);
   const db = publicDb();
   const { data: row, error } = await db.from("cars").select("*").eq("slug", slug).maybeSingle();
   if (error) throw error;
