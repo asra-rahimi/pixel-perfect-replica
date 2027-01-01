@@ -9,6 +9,11 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+// Photos and logos live on Lovable's file host under /__l5e/assets-v1. Inside Lovable this variable
+// is already set; on your own computer it is not, and without it every photo is a 404.
+process.env["LOVABLE_PREVIEW_HOST"] ||=
+  "id-preview--f2179a18-e467-4c2b-a8b7-8afc17473018.lovable.app";
+
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).

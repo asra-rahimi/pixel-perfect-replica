@@ -1,24 +1,28 @@
-# Pixel Perfect Replica
+# AutoTech
 
-Implement exactly the screenshot and nothing else
+<div dir="rtl">
 
-This project was built with [Lovable](https://lovable.dev).
+## اجرا روی لپ‌تاپ
 
-## Build with Lovable
+این پروژه با دوبار کلیک روی یک فایل باز نمی‌شود و باید با Node.js اجرا شود.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/f2179a18-e467-4c2b-a8b7-8afc17473018).
+۱. نسخهٔ LTS برنامهٔ Node.js (نسخهٔ ۲۲٫۱۲ یا بالاتر) را از <https://nodejs.org> نصب کنید.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+۲. در پوشهٔ پروژه (همان‌جا که `package.json` هست) ترمینال را باز کنید و این دو دستور را اجرا کنید:
 
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+</div>
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+npm install
 npm run dev
 ```
+
+<div dir="rtl">
+
+۳. نشانی‌ای را که جلوی `Local` نوشته می‌شود در مرورگر باز کنید و پنجرهٔ ترمینال را نبندید.
+
+- فایل `.env` باید کنار `package.json` باشد. نامش با نقطه شروع می‌شود و ممکن است هنگام کپی جا بماند.
+- اینترنت لازم است: اطلاعات خودروها و عکس‌ها از سرور خوانده می‌شوند.
+- آگهی‌ها، ثبت درخواست خرید، فرم تماس و پنل مدیریت به کلید خصوصی سرور نیاز دارند و فقط در نسخهٔ آنلاین کار می‌کنند.
+
+</div>
