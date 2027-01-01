@@ -1,49 +1,44 @@
-# AutoTech — سایت خودرو، قیمت روز و مقایسه
+# AutoTech 🚗
 
-<div dir="rtl">
+A Persian, right-to-left web app for exploring car specifications, tracking daily prices and comparing vehicles in the Iranian market, with listings for buying and selling cars.
 
-سایتی فارسی و راست‌چین برای دیدن مشخصات فنی، قیمت روز (با نام منبع) و مقایسهٔ خودروهای داخلی، مونتاژی و وارداتی بازار ایران، همراه با آگهی خرید و فروش.
+![Home page](screenshots/home.png)
 
-## امکانات
+![Car brands](screenshots/brands.png)
 
-- فهرست و جزئیات خودروها، برندها و موتورها
-- قیمت بازار و کارخانه با تاریخچه و منبع
-- مقایسه، علاقه‌مندی‌ها، گاراژ و سبد درخواست خرید
-- ثبت آگهی با عکس، حساب کاربری و پنل مدیریت
+## Features
 
-## فناوری‌ها
+- Browse cars, brands and engines with detailed specifications
+- Market and factory prices with history and cited sources
+- Car comparison, favorites, personal garage and purchase request cart
+- Listings with photo upload, user accounts and an admin panel
 
-| بخش | ابزار |
+## Tech Stack
+
+| Layer | Technologies |
 |---|---|
-| فرانت‌اند | React 19، TanStack Start، TypeScript، Tailwind CSS |
-| بک‌اند فعلی سایت | Supabase (از طریق Lovable Cloud) |
-| بک‌اند Python (در حال توسعه) | Starlette، SQLite، Pydantic، JWT |
+| Frontend | React 19, TanStack Start, TypeScript, Tailwind CSS |
+| Current backend | Supabase (via Lovable Cloud) |
+| Python backend (in development) | Starlette, SQLite, Pydantic, JWT |
 
-## وضعیت بک‌اند Python
+## Python Backend Status
 
-- [x] داده‌های خودرو (صفحهٔ اول، فهرست و جزئیات) به سایت وصل است
-- [x] API ثبت‌نام و ورود، آگهی، عکس، درخواست خرید، تماس و مدیریت
-- [ ] اتصال صفحه‌های مربوط به این APIها
+- [x] Car data (home, list and detail pages) connected to the site
+- [x] APIs for authentication, listings, photos, purchase requests, contact and administration
+- [ ] Connect the frontend pages to these APIs
 
-## اجرا روی کامپیوتر
+## Getting Started
 
-پیش‌نیازها: [Node.js](https://nodejs.org) نسخهٔ ۲۲، [Bun](https://bun.sh) و [Python](https://www.python.org/downloads/) ۳٫۱۰ یا بالاتر. دستورها برای PowerShell ویندوز هستند.
+**Prerequisites:** [Node.js](https://nodejs.org) 22, [Bun](https://bun.sh) and [Python](https://www.python.org/downloads/) 3.10+. Commands are for Windows PowerShell.
 
-### ۱. دریافت پروژه
-
-</div>
+### 1. Clone the repository
 
 ```powershell
 git clone https://github.com/asra-rahimi/pixel-perfect-replica.git
 cd pixel-perfect-replica
-git switch python-backend
 ```
 
-<div dir="rtl">
-
-### ۲. بک‌اند (ترمینال اول)
-
-</div>
+### 2. Start the backend (first terminal)
 
 ```powershell
 cd backend
@@ -52,11 +47,7 @@ python -m venv .venv
 .venv\Scripts\python.exe -m uvicorn app.main:app --port 8001
 ```
 
-<div dir="rtl">
-
-### ۳. فرانت‌اند (ترمینال دوم، در پوشهٔ اصلی)
-
-</div>
+### 3. Start the frontend (second terminal, project root)
 
 ```powershell
 $env:PY_API_URL="http://127.0.0.1:8001"
@@ -64,15 +55,11 @@ bun.cmd install
 bun.cmd run dev
 ```
 
-<div dir="rtl">
+Open <http://localhost:8080>. Images are loaded from Lovable's servers, so an internet connection is required.
 
-سایت در <http://localhost:8080> باز می‌شود. عکس‌ها از سرور Lovable خوانده می‌شوند و اینترنت لازم دارند.
+> **Note:** Without `SUPABASE_SERVICE_ROLE_KEY`, the listing, purchase, contact and admin features do not work locally. Never commit this key.
 
-بدون `SUPABASE_SERVICE_ROLE_KEY`، بخش‌های آگهی، خرید، تماس و مدیریت روی کامپیوتر شخصی کار نمی‌کنند.
-
-## تست
-
-</div>
+## Running Tests
 
 ```powershell
 cd backend
@@ -80,16 +67,16 @@ cd backend
 .venv\Scripts\python.exe -m pytest
 ```
 
-<div dir="rtl">
-
-## ساختار پروژه
-
-</div>
+## Project Structure
 
 ```
-├── src/        فرانت‌اند و توابع سمت سرور
-├── backend/    بک‌اند Python (جزئیات در backend/README.md)
-├── data/       داده‌های اولیهٔ خودروها
-├── drizzle/    ساختار دیتابیس Supabase
-└── public/     فایل‌های ثابت
+├── src/        Frontend and server functions
+├── backend/    Python backend (see backend/README.md)
+├── data/       Seed data for cars
+├── drizzle/    Supabase database schema
+└── public/     Static assets
 ```
+
+## Author
+
+**Asra Rahimi** · [GitHub](https://github.com/asra-rahimi)
