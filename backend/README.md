@@ -6,13 +6,13 @@ Starlette (پایهٔ FastAPI) + SQLite. ترمینال اول (بک‌اند):
 cd backend
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe -m uvicorn app.main:app --port 8000
+.venv\Scripts\python.exe -m uvicorn app.main:app --port 8001
 ```
 
 ترمینال دوم (فرانت، در پوشهٔ اصلی پروژه):
 
 ```powershell
-$env:PY_API_URL="http://127.0.0.1:8000"
+$env:PY_API_URL="http://127.0.0.1:8001"
 bun.cmd run dev
 ```
 
