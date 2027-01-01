@@ -4,7 +4,7 @@ A Persian, right-to-left web app for exploring car specifications, tracking dail
 
 ![Home page](screenshots/home.png)
 
-![Car brands](screenshots/brands.png)
+![Car listing with filters](screenshots/cars.png)
 
 ## Features
 
